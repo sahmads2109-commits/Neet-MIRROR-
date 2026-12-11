@@ -1,0 +1,9 @@
+{
+  "name": "NEET 2027 ASCEND 5.0 — AI Study OS",
+  "short_name": "NEET Study OS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "description": "Personal NEET 2027 Study OS with ASCEND 5.0 syllabus, 5-Salah slots, PYQ weightage, Spaced Repetition & 600+ Achievement Tracker."
+}
